@@ -6,6 +6,8 @@
 
 * base: add motorNewFocus module and image. by @gustavosr8 in
   https://github.com/cnpem/epics-in-docker/pull/205
+* base: add ADPilatus module. by @guirodrigueslima in
+  https://github.com/cnpem/epics-in-docker/pull/136
 
 ## v0.18.1
 
