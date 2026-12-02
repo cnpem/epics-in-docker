@@ -19,6 +19,7 @@ without any build step.
 
 | IOC              | Image                                  | IOC      |
 |------------------|----------------------------------------|----------|
+| AD Pilatus IOC   | `ghcr.io/cnpem/ad-pilatus-epics-ioc`   | `Pilatus`|
 | AD Xspress3 IOC  | `ghcr.io/cnpem/ad-xspress3-epics-ioc`  | `xspress3App`|
 | Elcomat300 IOC   | `ghcr.io/cnpem/elcomat3000-epics-ioc`  | `Elcomat3000` |
 | Industry Pack IOC | `ghcr.io/cnpem/industry-pack-epics-ioc` | `IndustryPack` |
