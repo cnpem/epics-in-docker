@@ -6,6 +6,8 @@
 
 * base: add motorNewFocus module and image. by @gustavosr8 in
   https://github.com/cnpem/epics-in-docker/pull/205
+* base: update pyDevSup to 2.1.0. by @gustavosr8 in
+  https://github.com/cnpem/epics-in-docker/pull/207
 
 ## v0.18.1
 
