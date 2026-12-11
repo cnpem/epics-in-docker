@@ -44,6 +44,7 @@ get_module_path "
 EPICS_BASE
 ASYN
 BUSY
+CALC
 SSCAN
 " > RELEASE.local
 echo "$module_releases" >> RELEASE.local
