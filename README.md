@@ -5,6 +5,9 @@ base](https://epics-controls.org/resources-and-support/base/epics-7/) and as
 many support modules as possible into a build image that can then be used to
 build thin IOC container images.
 
+The [epics-in-docker article presented at ICALEPCS 2025](https://epics.anl.gov/icalepcs-2025/doi/jacow-icalepcs2025-wepd031/index.html)
+contains relevant design information about the project.
+
 ## Base image
 
 The base image is built in CI and should be obtained directly from the [GitHub

@@ -4,6 +4,9 @@
 
 ### New features
 
+* Link ICALEPCS 2025 article in documentation. by @flaviomartil in
+  https://github.com/cnpem/epics-in-docker/issues/130
+
 * base: add motorNewFocus module and image. by @gustavosr8 in
   https://github.com/cnpem/epics-in-docker/pull/205
 
